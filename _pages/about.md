@@ -1,11 +1,9 @@
 
 ---
-permalink: /
+permalink: /index.html
 title: "About Me"
+layout: single
 author_profile: true
-redirect_from:
-  - /about/
-  - /about.html
 ---
 
 I am a Ph.D. student in Turfgrass Management at Louisiana State University, under the supervision of Dr. Eric J. DeBoer. My research focuses on integrating artificial intelligence, statistics, and remote sensing for precision turfgrass management.
